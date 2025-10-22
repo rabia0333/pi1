@@ -1,1 +1,4 @@
 print('rabia')
+
+
+input(i)
